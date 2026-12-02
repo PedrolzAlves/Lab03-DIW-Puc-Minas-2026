@@ -1,5 +1,7 @@
 # 🎓 Sistema de Matrículas 👨‍💻
 
+### 🌐 Acesse o sistema: **[matriculaslab03.vercel.app](https://matriculaslab03.vercel.app/)**
+
 > [!NOTE]
 > Sistema web para informatizar as matrículas de uma universidade: a **secretaria** monta o currículo do semestre, os **alunos** se matriculam em até 4 disciplinas obrigatórias + 2 optativas durante o período de matrículas e os **professores** consultam os alunos de cada disciplina.
 
@@ -32,6 +34,7 @@
 ---
 
 ## 📚 Índice
+- [Links Úteis](#-links-úteis)
 - [Sobre o Projeto](#-sobre-o-projeto)
 - [Histórias de Usuário](#-histórias-de-usuário)
 - [Diagrama de Casos de Uso](#-diagrama-de-casos-de-uso)
@@ -48,6 +51,12 @@
 - [Autores](#-autores)
 - [Agradecimentos](#-agradecimentos)
 - [Licença](#-licença)
+
+---
+
+## 🔗 Links Úteis
+* 🌐 **Demo Online:** [https://matriculaslab03.vercel.app/](https://matriculaslab03.vercel.app/)
+  > 💻 Aplicação hospedada na Vercel. Usuários de teste (senha `123456`): `secretaria@teste.com`, `professor@teste.com`, `aluno1@teste.com` … `aluno5@teste.com`.
 
 ---
 
