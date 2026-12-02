@@ -1,0 +1,42 @@
+@startuml caso-de-uso
+' Diagrama de Casos de Uso - Sistema de Matrículas
+' Para visualizar: https://www.plantuml.com/plantuml ou extensão "PlantUML" no VS Code
+left to right direction
+skinparam packageStyle rectangle
+
+actor Aluno
+actor Professor
+actor Secretaria
+actor "Sistema de Cobranças" as Cobranca <<sistema>>
+
+rectangle "Sistema de Matrículas" {
+  usecase "UC01 - Fazer login" as UC01
+  usecase "UC02 - Matricular-se em disciplina\n(4 obrigatórias + 2 optativas)" as UC02
+  usecase "UC03 - Cancelar matrícula" as UC03
+  usecase "UC04 - Consultar alunos\nmatriculados por disciplina" as UC04
+  usecase "UC05 - Manter cursos" as UC05
+  usecase "UC06 - Manter disciplinas\n(gerar currículo do semestre)" as UC06
+  usecase "UC07 - Manter alunos e professores" as UC07
+  usecase "UC08 - Abrir período de matrículas" as UC08
+  usecase "UC09 - Encerrar período\n(ativar/cancelar disciplinas)" as UC09
+  usecase "UC10 - Notificar cobrança" as UC10
+}
+
+Aluno --> UC01
+Aluno --> UC02
+Aluno --> UC03
+
+Professor --> UC01
+Professor --> UC04
+
+Secretaria --> UC01
+Secretaria --> UC05
+Secretaria --> UC06
+Secretaria --> UC07
+Secretaria --> UC08
+Secretaria --> UC09
+
+UC02 ..> UC10 : <<include>>
+UC03 ..> UC10 : <<include>>
+UC10 --> Cobranca
+@enduml

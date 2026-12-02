@@ -1,0 +1,13 @@
+/* Estilos complementares ao Bootstrap */
+body {
+  background-color: #f5f6f8;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
